@@ -1,5 +1,5 @@
 # Eventide sites
 
-Static websites for Eventide, hosted on Cloudflare Pages.
+Static websites for Eventide, hosted on Cloudflare Workers (static assets).
 
-- `eventideaccounting/` — eventideaccounting.com (Cloudflare Pages build output directory: `eventideaccounting`)
+- `eventideaccounting/` — eventideaccounting.com. Worker name `eventideaccounting`, root directory `eventideaccounting`, files in `public/`.
