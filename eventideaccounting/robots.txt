@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://eventideaccounting.com/sitemap.xml
