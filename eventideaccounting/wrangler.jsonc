@@ -2,6 +2,10 @@
   "name": "eventideaccounting",
   "compatibility_date": "2026-12-01",
   "workers_dev": true,
+  "routes": [
+    { "pattern": "eventideaccounting.com", "custom_domain": true },
+    { "pattern": "www.eventideaccounting.com", "custom_domain": true }
+  ],
   "assets": {
     "directory": "./public"
   }
