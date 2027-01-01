@@ -2,5 +2,11 @@
   "name": "eventidecfo",
   "compatibility_date": "2026-12-01",
   "workers_dev": true,
-  "assets": { "directory": "./public" }
+  "routes": [
+    { "pattern": "eventidecfo.com", "custom_domain": true },
+    { "pattern": "www.eventidecfo.com", "custom_domain": true }
+  ],
+  "assets": {
+    "directory": "./public"
+  }
 }
